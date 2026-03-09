@@ -1,0 +1,25 @@
+const Colors = {
+  background: '#0A0A0A',
+  surface: '#141414',
+  surfaceLight: '#1E1E1E',
+  surfaceBorder: '#2A2A2A',
+  text: '#FFFFFF',
+  textSecondary: '#9CA3AF',
+  textMuted: '#6B7280',
+  safe: '#22C55E',
+  safeDim: '#166534',
+  warning: '#F59E0B',
+  warningDim: '#92400E',
+  danger: '#EF4444',
+  dangerDim: '#991B1B',
+  info: '#3B82F6',
+  infoDim: '#1E40AF',
+  accent: '#8B5CF6',
+  orange: '#F97316',
+  orangeDim: '#9A3412',
+  tint: '#3B82F6',
+  tabIconDefault: '#6B7280',
+  tabIconSelected: '#3B82F6',
+};
+
+export default Colors;
